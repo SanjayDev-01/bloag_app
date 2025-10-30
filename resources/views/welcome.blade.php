@@ -6,6 +6,7 @@
     <title>My Website</title>
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
+{{-- this is body content --}}
 <body class="bg-gray-50">
     <!-- Navigation -->
     <nav class="bg-white shadow-lg">
