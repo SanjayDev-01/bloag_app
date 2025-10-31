@@ -19,7 +19,7 @@ Route::get('/contact', function () {
 })->name('contact');
 
 
-
+Route::post('/contact/send', [App\Http\Controllers\ContactController::class, 'send'])->name('contact.send');
 
 
 
